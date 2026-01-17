@@ -1,4 +1,4 @@
-import './winner.css';
+import "./Winner.css";
 
 const Winner = () => {
   return (
