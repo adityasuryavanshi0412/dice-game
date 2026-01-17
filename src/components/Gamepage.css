@@ -1,0 +1,110 @@
+.gameContainer {
+  background-color: blue;
+  padding: 20px;
+  min-height: 100vh;
+  color: white;
+}
+.top {
+  height: 150px;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+.topLeft {
+  text-align: center;
+}
+
+.topLeft h1 {
+  font-size: 60px;
+}
+
+.topRight * {
+  display: flex;
+  justify-content: end;
+  gap: 10px;
+}
+.box:hover {
+  background-color: black;
+  transition: 0.4s background ease-in;
+  color: white;
+  border-color: white;
+}
+.box {
+  background-color: white;
+  border: 2px solid black;
+  display: flex;
+  color: black;
+  justify-content: center;
+  align-items: center;
+  height: 40px;
+  width: 40px;
+  transition: 0.4s background ease-out;
+  border-radius: 5px;
+}
+.rightText {
+  margin-top: 10px;
+}
+.selectNum {
+  font-size: 40px;
+}
+
+.mainContainer {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.mainContainer button {
+  width: 300px;
+  padding: 5px;
+  border-radius: 5px;
+  border-color: white;
+  margin-top: 10px;
+}
+.btn1 {
+  background-color: white;
+  transition: 0.4s background ease-out;
+}
+.btn2 {
+  background-color: black;
+  color: white;
+  transition: 0.4s background ease-out;
+}
+.btn2:hover {
+  background-color: white;
+  color: black;
+  transition: 0.4s background ease-in;
+}
+
+.btn1:hover {
+  background-color: black;
+  color: white;
+  transition: 0.4s background ease-in;
+}
+.mainContainer button:active {
+  scale: 95%;
+}
+.ruleShow {
+  margin-top: 15px;
+  color: blue;
+  padding: 10px;
+  background-color: pink;
+}
+.ruleHide {
+  display: none;
+}
+.mainContainer img {
+  background-color: white;
+  border-radius: 15px;
+}
+
+@media screen and (max-width: 600px) {
+  .top {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    height: 300px;
+    justify-content: start;
+  }
+}

@@ -1,0 +1,16 @@
+.winner {
+  height: 100vh;
+  padding: 20px;
+  background-color: blue;
+  color: white;
+  display: flex;
+  flex-direction: column;
+}
+@media screen and (max-width: 600px) {
+  .winner h1 {
+    font-size: 20px;
+  }
+  .winner h2 {
+    font-size: 15px;
+  }
+}

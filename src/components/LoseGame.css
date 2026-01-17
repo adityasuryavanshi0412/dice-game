@@ -1,0 +1,16 @@
+.lose {
+  height: 100vh;
+  padding: 20px;
+  background-color: blue;
+  color: white;
+  display: flex;
+  flex-direction: column;
+}
+@media screen and (max-width: 600px) {
+  .lose h1 {
+    font-size: 20px;
+  }
+  .lose h2 {
+    font-size: 15px;
+  }
+}
